@@ -1,0 +1,16 @@
+{
+  "id": "isospectral-spherical-space-forms-smallest-dimension",
+  "title": "Smallest dimension of isospectral spherical space forms with non-isomorphic fundamental groups",
+  "statement": "A *spherical space form* of dimension $n$ is a quotient $S^n/\\Gamma$ of the round unit sphere $S^n \\subset \\mathbb{R}^{n+1}$ by a finite subgroup $\\Gamma \\le O(n+1)$ acting freely on $S^n$, with the induced Riemannian metric. Two such manifolds are *isospectral* if their Laplace–Beltrami operators have the same eigenvalues with the same multiplicities.\n\n**Question** (Colantonio–Lauret, Question 5.1). What is the smallest dimension $n$ for which there exist isospectral $n$-dimensional spherical space forms $S^n/\\Gamma_1$ and $S^n/\\Gamma_2$ with $\\Gamma_1 \\not\\cong \\Gamma_2$?\n\nBy the results cited below the answer is $7$, $11$ or $15$. Equivalently: do such pairs exist in dimension $7$? If not, do they exist in dimension $11$?",
+  "why_open": "Stated as open by M. Colantonio and E. A. Lauret, *The fundamental group of a spherical space form is not audible* (arXiv:2602.12939, v2, August 2026), Question 5.1. Their table: no pair in dimensions 3, 5 (Ikeda 1980), 9 and 13 (Ikeda 1980, Thm 3.1); pairs exist in dimension 15 (their Remark 4.5); dimensions 7 and 11 unknown, even for groups of Wolf's Type I. In dimension 7 (resp. 11) Type I groups have $d \\in \\{2,4\\}$ (resp. $d \\in \\{2,3,6\\}$), and their Proposition 5.2 excludes $d = 2$. Latest progress known to the proposer: an AI-assisted preprint (not peer-reviewed) by the proposer, github.com/koolkao/cl-q53-isospectral-space-forms (v0.4.0, Zenodo), claims that in dimension 7 no pair exists with a Type I group, and that in dimension 11 the only open Type I case is $(d,t) = (3,2)$; groups of Wolf types II–VI in dimensions 7 and 11 are untreated. M. Colantonio, arXiv:2609.01920 (2026), treats $d = 2$ dicyclic examples and does not settle dimensions 7 or 11.",
+  "references": [
+    "https://arxiv.org/abs/2602.12939",
+    "https://arxiv.org/abs/2609.01920",
+    "https://doi.org/10.18910/10475",
+    "https://github.com/koolkao/cl-q53-isospectral-space-forms"
+  ],
+  "fields": ["Differential Geometry"],
+  "authors": ["Mattia Colantonio", "Emilio A. Lauret"],
+  "year": 2026,
+  "proposer": "koolkao"
+}
