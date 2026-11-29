@@ -1,0 +1,20 @@
+{
+  "id": "non-hamiltonian-chordal-graph-toughness-exactly-three-halves",
+  "title": "A non-Hamiltonian chordal graph of toughness exactly 3/2 (MathOverflow 504792)",
+  "statement": "All graphs are finite and simple. A graph $G$ is *chordal* if every cycle of length at least $4$ in $G$ has a chord (an edge joining two non-consecutive vertices of the cycle). For a non-complete graph $G$, its *toughness* is\n$$\\tau(G) = \\min\\Big\\{ \\frac{|S|}{c(G - S)} \\;:\\; S \\subseteq V(G),\\ c(G - S) \\ge 2 \\Big\\},$$\nwhere $c(G-S)$ is the number of connected components of $G - S$; for a complete graph $\\tau(G) = \\infty$. $G$ is *Hamiltonian* if it has a cycle through all of its vertices.\n\n**Question** (MathOverflow 504792). Is there a chordal graph $G$ with $\\tau(G) = 3/2$ exactly that is not Hamiltonian?\n\nContext: Kratsch asked whether every $3/2$-tough chordal graph is Hamiltonian; Bauer, Broersma and Veldman (2000) answered no with non-Hamiltonian chordal graphs of toughness $(\\ell + 3m)/(2m+1)$ ($\\ell \\ge 2$, $m \\ge 2\\ell + 3$), which is never equal to $3/2$.",
+  "why_open": "Asked on MathOverflow by Licheng Zhang (question 504792, 9 December 2025), who notes that the Bauer–Broersma–Veldman family (Discrete Appl. Math. 99 (2000) 317–321) never has toughness exactly 3/2 and that a computer search found no example on at most 13 vertices. The question had no answers and no comments when checked on 29 November 2026, and we found no answer in the literature. Disclosure: the proposer has a claimed solution in an AI-assisted, not peer-reviewed preprint, github.com/koolkao/mo504792-chordal-toughness (v1.0.0, Zenodo DOI 10.5281/zenodo.24605476): the answer is yes, with explicit chordal non-Hamiltonian graphs of toughness exactly 3/2 on 34 and 39 vertices (paper proof plus SAT checks with DRAT/LRAT certificates; no Lean proof yet). Reviewers may judge whether an unrefereed claimed solution leaves the problem open; the proposal is made so that the answer can be settled by a machine-checked proof on this site.",
+  "references": [
+    "https://mathoverflow.net/questions/504792",
+    "https://doi.org/10.1016/S0166-218X%2899%2900141-9",
+    "https://github.com/koolkao/mo504792-chordal-toughness"
+  ],
+  "fields": [
+    "Graph Theory",
+    "Combinatorics"
+  ],
+  "authors": [
+    "Licheng Zhang"
+  ],
+  "year": 2025,
+  "proposer": "koolkao"
+}
